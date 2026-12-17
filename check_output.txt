@@ -1,0 +1,24 @@
+PC-90201: expert verification, no official checking program.
+Local diagnostic outputs; assertions enabled. See README.md.
+
+$ python3 -IBS submission/covers.py
+bilinear local trace: both orientations and both symbols pass
+n 1 direct = rejoined 286 open 579/4 no binomial 286
+n 2 direct = rejoined 164459/2 open 1501991/72 no binomial 123543
+n 3 direct = rejoined 71065720/3 open 577214743/192 no binomial 59333748
+
+$ python3 -IB submission/example.py
+coherent False p 1/3 b 59049/500
+coherent False p 1/2 b 23409/200
+coherent False p 2/3 b 59049/500
+coherent True p 1/3 b 59049/500
+coherent True p 1/2 b 23409/200
+coherent True p 2/3 b 59049/500
+strict positivity, partial transpose, all five updates and separation checks pass
+
+$ python3 -IB submission/split.py
+t 1/2 min table entry 1/10000 positive factors, reconstruction and marginals pass
+t 1/11 min table entry 1/302500 positive factors, reconstruction and marginals pass
+t 1/100 min table entry 1/25000000 positive factors, reconstruction and marginals pass
+isotropic fill changes marginals (negative control)
+All checks passed! (Ruff)
